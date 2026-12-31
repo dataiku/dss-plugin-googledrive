@@ -149,8 +149,6 @@ class GoogleDriveUtils(object):
                 raise GoogleDriveUtilsError('An element of the path is longer than the allowed 1024 characters')
             if element in special_names:
                 raise GoogleDriveUtilsError('Special name "{0}" is not allowed in a Google Drive path'.format(element))
-            if element.endswith(' '):
-                raise GoogleDriveUtilsError('An element of the path contains a trailing space')
             if element.startswith('.well-known/acme-challenge'):
                 raise GoogleDriveUtilsError('An element of the path starts with ".well-known/acme-challenge"')
 
